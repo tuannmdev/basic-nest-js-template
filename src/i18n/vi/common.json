@@ -1,0 +1,14 @@
+{
+  "welcome": "Chào mừng đến với Todo API!",
+  "success": "Thành công",
+  "error": "Đã xảy ra lỗi",
+  "notFound": "Không tìm thấy",
+  "unauthorized": "Không có quyền truy cập",
+  "forbidden": "Bị cấm truy cập",
+  "badRequest": "Yêu cầu không hợp lệ",
+  "internalServerError": "Lỗi máy chủ nội bộ",
+  "validationFailed": "Xác thực thất bại",
+  "created": "Tạo thành công",
+  "updated": "Cập nhật thành công",
+  "deleted": "Xóa thành công"
+}

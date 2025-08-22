@@ -1,0 +1,17 @@
+{
+  "taskCreated": "Task created successfully",
+  "taskUpdated": "Task updated successfully",
+  "taskDeleted": "Task deleted successfully",
+  "taskNotFound": "Task not found",
+  "taskCompleted": "Task completed",
+  "taskPending": "Task pending",
+  "titleRequired": "Title is required",
+  "descriptionRequired": "Description is required",
+  "taskList": "Task list",
+  "taskDetail": "Task detail",
+  "invalidStatus": "Invalid status",
+  "invalidPriority": "Invalid priority",
+  "invalidDueDate": "Invalid due date",
+  "invalidUserId": "Invalid user ID",
+  "userIdRequired": "User ID is required"
+}

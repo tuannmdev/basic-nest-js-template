@@ -1,0 +1,13 @@
+{
+  "userCreated": "Người dùng đã được tạo thành công",
+  "userUpdated": "Người dùng đã được cập nhật thành công",
+  "userDeleted": "Người dùng đã được xóa thành công",
+  "userNotFound": "Không tìm thấy người dùng",
+  "userAlreadyExists": "Người dùng đã tồn tại",
+  "invalidEmail": "Email không hợp lệ",
+  "emailRequired": "Email là bắt buộc",
+  "nameRequired": "Tên là bắt buộc",
+  "nameMinLength": "Tên phải có ít nhất 2 ký tự",
+  "userList": "Danh sách người dùng",
+  "userDetail": "Chi tiết người dùng"
+}

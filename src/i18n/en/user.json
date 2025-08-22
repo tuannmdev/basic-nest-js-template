@@ -1,0 +1,13 @@
+{
+  "userCreated": "User created successfully",
+  "userUpdated": "User updated successfully",
+  "userDeleted": "User deleted successfully",
+  "userNotFound": "User not found",
+  "userAlreadyExists": "User already exists",
+  "invalidEmail": "Invalid email",
+  "emailRequired": "Email is required",
+  "nameRequired": "Name is required",
+  "nameMinLength": "Name must be at least 2 characters",
+  "userList": "User list",
+  "userDetail": "User detail"
+}

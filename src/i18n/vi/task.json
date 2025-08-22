@@ -1,0 +1,17 @@
+{
+  "taskCreated": "Nhiệm vụ đã được tạo thành công",
+  "taskUpdated": "Nhiệm vụ đã được cập nhật thành công",
+  "taskDeleted": "Nhiệm vụ đã được xóa thành công",
+  "taskNotFound": "Không tìm thấy nhiệm vụ",
+  "taskCompleted": "Nhiệm vụ đã hoàn thành",
+  "taskPending": "Nhiệm vụ đang chờ xử lý",
+  "titleRequired": "Tiêu đề là bắt buộc",
+  "descriptionRequired": "Mô tả là bắt buộc",
+  "taskList": "Danh sách nhiệm vụ",
+  "taskDetail": "Chi tiết nhiệm vụ",
+  "invalidStatus": "Trạng thái không hợp lệ",
+  "invalidPriority": "Mức độ ưu tiên không hợp lệ",
+  "invalidDueDate": "Ngày hết hạn không hợp lệ",
+  "invalidUserId": "ID người dùng không hợp lệ",
+  "userIdRequired": "ID người dùng là bắt buộc"
+}
